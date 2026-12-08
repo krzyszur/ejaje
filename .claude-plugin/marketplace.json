@@ -13,6 +13,11 @@
       "name": "engineering-kit",
       "source": "./plugins/engineering-kit",
       "description": "Engineering analysis workflows: design of experiments, simulation campaigns, surrogate models"
+    },
+    {
+      "name": "inventory-kit",
+      "source": "./plugins/inventory-kit",
+      "description": "Cataloguing and labelling physical things and samples in thingbase (QR codes, sub-codes, locations)"
     }
   ]
 }

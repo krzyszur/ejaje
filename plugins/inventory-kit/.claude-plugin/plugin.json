@@ -1,0 +1,5 @@
+{
+  "name": "inventory-kit",
+  "description": "Cataloguing and labelling physical things and samples in thingbase (QR codes, sub-codes, locations)",
+  "version": "0.1.0"
+}
